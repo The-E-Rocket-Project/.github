@@ -48,6 +48,7 @@ Main developer team:
 - [Pedro Martins](https://github.com/PedromcaMartins)
 - [André Fonte](https://scholar.google.com/citations?user=jJ83ojUAAAAJ&hl)
 - [Sofia Oliveira](https://github.com/sofiavldd2005) 
+- [Filipe Vieira](https://github.com/FMVieira03)
 - [Paulo Oliveira](https://scholar.google.com/citations?hl=pt-PT&user=V97jzbwAAAAJ&view_op=list_works&sortby=pubdate)
 
 The authors would like to thank everyone at the DSOR lab of the Institute for Systems and Robotics (ISR -Lisboa) for their valuable insights and support throughout the development of this project. A special thank you goes to [Marcelo Jacinto](https://scholar.google.com/citations?user=tVPo_z0AAAAJ&hl=en) who shared with us all the knowledge he acquired while developing his own project [Pegasus Research](https://github.com/PegasusResearch).
